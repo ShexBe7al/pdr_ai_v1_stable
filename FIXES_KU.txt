@@ -1,0 +1,34 @@
+PDR AI V1 Stable - گۆڕانکارییەکان
+
+1. ScannerAI:
+- پشکنینی API Key و بوونی فایل زیاد کرا.
+- پشکنینی HTTP status code زیاد کرا.
+- Timeout و Network error handling زیاد کرا.
+- وەڵامی نادروستی JSON پارێزرا.
+- prediction ـی ناتەواو پشتگوێ خرا.
+
+2. Gallery:
+- Loading state و Error message زیاد کرا.
+- API Key پشکنین زیاد کرا.
+- دوای scan ڕاستەوخۆ ReportPage دەکرێتەوە.
+- قەبارەی ڕاستەقینەی وێنە بۆ bounding boxes دەنێردرێت.
+
+3. Camera:
+- memory leak ـی image codec چاک کرا.
+- قەبارەی وێنە بە شێوەی پارێزراو دەخوێنرێتەوە.
+
+4. Home:
+- دوگمەی Reports چیتر بە هەڵە Camera ناکاتەوە.
+- Bottom navigation ڕێکخرا.
+- دەق و ڕوکار پاک کرایەوە.
+
+5. Splash:
+- navigation و formatting پاک کرایەوە.
+
+6. iOS / GitHub Actions:
+- Info.plist پشکنرا و دروستە.
+- ios.yml پشکنرا و YAML ـەکە دروستە.
+
+تێبینی:
+- Flutter لە ژینگەی پشکنین دانەمەزراوە، بۆیە flutter analyze/build لێرە بە کردار نەکرا.
+- پێش build، GitHub Secret بە ناوی ROBOFLOW_API_KEY پێویستە.
